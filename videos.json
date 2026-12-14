@@ -9,12 +9,6 @@
   ],
   "locked": [
     {
-      "id": "90b1846cf733",
-      "title": "Sample Video 1",
-      "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample1.jpg",
-      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4"
-    },
-    {
       "id": "399605c61cdd",
       "title": "Sample Video 2",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample2.jpg",
