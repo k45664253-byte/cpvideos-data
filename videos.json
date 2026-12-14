@@ -1,23 +1,26 @@
 {
-  "free": [
+  "free": [],
+  "locked": [
     {
+      "id": "90b1846cf733",
       "title": "Sample Video 1",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample1.jpg",
       "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4"
-    }
-  ],
-  "locked": [
+    },
     {
+      "id": "399605c61cdd",
       "title": "Sample Video 2",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample2.jpg",
       "url": "https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_5MB.mp4"
     },
     {
+      "id": "763b99b2e83f",
       "title": "Sample Video 3",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample3.jpg",
       "url": "https://test-videos.co.uk/vids/sintel/mp4/h264/720/Sintel_720_10s_5MB.mp4"
     },
     {
+      "id": "93a7efaba592",
       "title": "Sample Video 4",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample4.jpg",
       "url": "https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4"
