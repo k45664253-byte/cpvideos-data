@@ -4,14 +4,14 @@
       "title": "Sample Video 1",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample1.jpg",
       "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4"
-    },
+    }
+  ],
+  "locked": [
     {
       "title": "Sample Video 2",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample2.jpg",
       "url": "https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_5MB.mp4"
-    }
-  ],
-  "locked": [
+    },
     {
       "title": "Sample Video 3",
       "thumb": "https://raw.githubusercontent.com/k45664253-byte/cpvideos-data/main/thumbs/sample3.jpg",
